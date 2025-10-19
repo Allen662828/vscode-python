@@ -74,5 +74,10 @@
     "python.testing.pytestEnabled": true,
     "rust-analyzer.linkedProjects": [
         ".\\python-env-tools\\Cargo.toml"
-    ]
+    ],
+    "CodeGPT.apiKey": "Docker",
+    "inlineChat.accessibleDiffView": "on",
+    "inlineChat.enableV2": true,
+    "inlineChat.notebookAgent": true
+
 }
